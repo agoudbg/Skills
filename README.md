@@ -10,6 +10,7 @@ Skills are written in English. Generated content follows the language requested 
 | --- | --- |
 | [Code2Doc](skills/code2doc/SKILL.md) | Create or update end-user documentation from a feature's implementation code, with reader-facing voice and leak protection. |
 | [Concise UI Copy](skills/ui-copy-restraint/SKILL.md) | Write necessary interface copy clearly when building or editing an interface. Avoid development commentary, redundant descriptions, and excessive explanation. |
+| [Update All Deps](skills/update-all-deps/SKILL.md) | Upgrade every dependency to its latest version with a fixed commit granularity: in-range bumps together, majors without code changes together, each breaking major confirmed with the user and migrated on its own, and every commit verified in an isolated copy. |
 
 ## Installation and updates
 
